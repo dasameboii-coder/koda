@@ -1,0 +1,11 @@
+# Koda's private chat memory: never upload
+koda_memory.json
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
